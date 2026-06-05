@@ -1,0 +1,73 @@
+li:last-chile(){
+
+}
+
+li:nth-child(even ){
+list-style:none;
+
+}
+
+artical p : first-chile{
+
+}
+a:hovers{
+
+}
+a:visited{
+
+}
+a:link{
+text-decoration   : none;
+}
+a:active {
+font-weight:bold , bolder, light , 100,200..
+color :
+}
+
+
+ id :abc then access via "#" #abc 
+ access class  via  "." . class{
+
+ }  
+
+ highest priority is inline css, then id then class then selector 
+
+ font-size : 10px;
+ text-transform  : uppercase
+ font-style : italic
+ font-family : sans-serif   
+    
+    ul.c{
+        list-style-type : circle ,  upper-roman , lower-roman, decimal , square, disc , upper-alpa
+        upper-roman , upper-alphs, decimal , circle, disc, square,
+         background : red, 
+    }
+    <a href : "<url>"> click here </a>
+    nav a:link{
+        font-size : 90px;
+    }
+    <strong> </strong>
+
+    <a href : "about.html"> about us </a>
+    border-top, bottom left , right :90px , solid doted, dashed , red, 
+
+    <footer> &copy,  &uarr  , larr , &diams  &hearts , &clubs</footer>
+    line-height :1.5
+    text-align :left, center,justify(space equal to all) ,  right , left
+    background-color:
+    cursor : zoom-in , pointer, not-allowed , wait , help,crosshair
+    pointer, zoom-in , crosshair, wait, help .
+        padding - top , padding bottom , padding-left
+
+        padding : top right bottom left
+        <aside> </aside>
+        <artical> </artical>
+
+        height :
+        width :100%
+        object-fit : fill ,cover , contain , none, scale-down,
+
+        margin-left:auto;
+        margin-right:auto 
+        browser set both side same margin based on screen size it use to set on  middle 
+        
